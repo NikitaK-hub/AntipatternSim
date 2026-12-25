@@ -1,0 +1,7 @@
+simpy
+numpy
+scipy
+pandas
+statsmodels
+matplotlib
+PySide6
